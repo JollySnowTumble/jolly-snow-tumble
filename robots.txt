@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jolly-snow-tumble.vercel.app/sitemap.xml

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jolly Snow Tumble - Free Santa Claus Platformer Game</title>
+<meta name="description" content="Play Jolly Snow Tumble for free: help Santa deliver presents and rescue his 9 reindeer across 9 snowy levels. A Christmas platformer with no downloads, on phone or PC.">
+<link rel="canonical" href="https://jolly-snow-tumble.vercel.app/en/">
+<link rel="alternate" hreflang="es" href="https://jolly-snow-tumble.vercel.app/"><link rel="alternate" hreflang="en" href="https://jolly-snow-tumble.vercel.app/en/"><link rel="alternate" hreflang="x-default" href="https://jolly-snow-tumble.vercel.app/">
+<link rel="icon" href="https://jajagaming.com/assets/thumbs/jolly-snow-tumble.webp" type="image/webp">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jolly Snow Tumble">
+<meta property="og:title" content="Jolly Snow Tumble - Free Santa Claus Platformer Game"><meta property="og:description" content="Play Jolly Snow Tumble for free: help Santa deliver presents and rescue his 9 reindeer across 9 snowy levels. A Christmas platformer with no downloads, on phone or PC.">
+<meta property="og:url" content="https://jolly-snow-tumble.vercel.app/en/"><meta property="og:image" content="https://jajagaming.com/assets/thumbs/jolly-snow-tumble.webp"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Jolly Snow Tumble", "url": "https://jolly-snow-tumble.vercel.app/en/", "description": "Play Jolly Snow Tumble for free: help Santa deliver presents and rescue his 9 reindeer across 9 snowy levels. A Christmas platformer with no downloads, on phone or PC.", "image": "https://jajagaming.com/assets/thumbs/jolly-snow-tumble.webp", "inLanguage": "en", "genre": ["Platformer", "Arcade", "Christmas"], "gamePlatform": ["Web browser", "Android", "iOS", "PC"], "applicationCategory": "Game", "operatingSystem": "Any", "isAccessibleForFree": true, "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://jajagaming.com/en/games/jolly-snow-tumble/"], "publisher": {"@type": "Organization", "name": "JaJaGaming", "url": "https://jajagaming.com/en/", "logo": "https://jajagaming.com/assets/brand/logo.svg"}}</script>
+<style>
+:root{--bg:#fff;--ink:#1a1a1b;--mut:#787c7e;--line:#d3d6da;--key:#d3d6da;--green:#6aaa64;--yellow:#c9b458;--red:#c8102e;--card:#fff;--shade:rgba(255,255,255,.55)}
+@media (prefers-color-scheme:dark){:root{--bg:#121213;--ink:#f8f8f8;--mut:#9a9a9c;--line:#3a3a3c;--key:#3a3a3c;--card:#1d1d1f;--shade:rgba(0,0,0,.55)}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.5 "Helvetica Neue",Arial,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+a{color:inherit}
+header{width:100%;max-width:960px;display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 12px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:clamp(17px,4.4vw,26px);font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+header h1 span{color:var(--red)}
+.ib{display:flex;gap:4px}
+.ib button{width:36px;height:36px;display:grid;place-items:center;background:none;border:0;border-radius:6px;color:var(--ink);cursor:pointer}
+.ib button:hover{background:var(--line)}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sub{margin:10px 0 12px;font-size:13.5px;color:var(--mut)}
+.sub a{text-decoration:none;cursor:pointer}.sub a.on{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.sub i{font-style:normal;margin:0 6px}
+.stage{width:min(100% - 20px,960px,(100vh - 190px)*1.6);aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#0d1b2a;box-shadow:0 0 0 1px var(--line)}
+.stage iframe{width:100%;height:100%;border:0;display:block}
+.bar{display:flex;align-items:center;gap:10px;margin:12px 0 0;font-size:14px;color:var(--mut)}
+.btn{font-weight:600;font-size:13px;font-family:inherit;padding:6px 12px;border-radius:4px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.red{border-color:#f2b8b5;color:var(--red)}
+.btn:hover{background:var(--line)}
+.ad{display:flex;align-items:center;gap:12px;width:min(100% - 20px,340px);margin:18px 0 0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--card)}
+.ad img{width:44px;height:44px;border-radius:8px;flex:none}
+.ad small{display:block;font-size:10px;color:var(--mut)}
+.ad b{display:block;font-size:13px;line-height:1.25}
+.ad p{margin:2px 0 0;font-size:11px;color:var(--mut);line-height:1.3}
+.ad span.go{flex:none;background:var(--green);color:#fff;font-weight:700;font-size:11px;font-family:inherit;padding:8px 10px;border-radius:4px}
+footer{margin:14px 0 24px;text-align:center;font-size:11.5px;color:var(--mut);padding:0 12px}
+footer a{color:var(--mut)}footer i{font-style:normal;margin:0 5px}
+footer p{margin:0 0 4px}
+/* modal */
+.ov{position:fixed;inset:0;background:var(--shade);display:none;align-items:flex-start;justify-content:center;padding:36px 12px;z-index:50}
+.ov.open{display:flex}
+.md{position:relative;width:min(100%,430px);max-height:calc(100vh - 72px);overflow:auto;background:var(--card);border-radius:8px;box-shadow:0 4px 23px rgba(0,0,0,.2);padding:18px 20px 16px}
+.md h2{margin:0 0 12px;text-align:center;font-size:17px}
+.md h3{margin:4px 0 6px;font-size:15px}
+.md p{margin:0 0 10px;font-size:14px}
+.md .x{position:absolute;right:10px;top:12px;background:none;border:0;color:var(--ink);cursor:pointer}
+.md .x svg{width:20px;height:20px}
+.md img.hero{display:block;width:120px;height:120px;border-radius:10px;margin:0 auto 12px}
+kbd{display:inline-block;min-width:22px;padding:0 5px;border-radius:4px;background:var(--key);font-weight:700;font-size:12px;line-height:20px;font-family:inherit;text-align:center}
+.step{display:none}.step.on{display:block}
+.steps-nav{display:flex;justify-content:center;gap:8px;align-items:center;margin-top:12px;font-size:13.5px}
+.steps-nav button{background:none;border:0;color:var(--mut);cursor:pointer;font:inherit}
+.steps-nav button.nx{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.dots{display:flex;gap:5px;justify-content:center;margin-top:10px}.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--green)}
+ol.lv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+ol.lv li{border-radius:4px;padding:7px 6px;text-align:center;color:#fff;font-size:12px;line-height:1.25}
+ol.lv li b{display:block;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+ol.lv li:nth-child(odd){background:var(--green)}ol.lv li:nth-child(even){background:var(--yellow)}ol.lv li:last-child{background:var(--red)}
+.note{font-size:12.5px;color:var(--mut);text-align:center;margin-top:10px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border:0}
+.toast{position:fixed;top:64px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.toast.show{opacity:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:520px){header{padding:0 6px}.ib button{width:32px}.ib{gap:0}}
+</style>
+</head><body>
+<header>
+ <div class="ib"><button type="button" aria-label="How to play" onclick="openM('help')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.3-2.7 4"/><circle cx="12" cy="17.3" r=".6" fill="currentColor"/></svg></button><button type="button" aria-label="Levels" onclick="openM('lv')"><svg viewBox="0 0 24 24"><path d="M5 20V11M10 20V5M15 20v-7M20 20v-4"/></svg></button></div>
+ <h1>Jolly <span>Snow</span> Tumble</h1>
+ <div class="ib"><button type="button" aria-label="Share" onclick="share()"><svg viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg></button><button type="button" aria-label="Settings" onclick="openM('set')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
+</header>
+<nav class="sub"><a class="on" onclick="focusGame()">Play</a><i>·</i><a onclick="openM('lv')">Levels</a><i>·</i><a onclick="openM('help')">How to play</a></nav>
+<main class="stage" id="stage"><iframe id="game" src="https://jajagaming.com/games/jolly-snow-tumble/index.html?lang=en" title="Jolly Snow Tumble" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe></main>
+<div class="bar"><button class="btn" type="button" onclick="full()">⛶ Fullscreen</button><button class="btn red" type="button" onclick="restart()">↻ Restart game</button></div>
+<a class="ad" href="https://jajagaming.com/en/"><img src="https://jajagaming.com/assets/brand/icon.svg" alt="JaJaGaming"><span style="flex:1;min-width:0"><small>JaJaGaming · Free games</small><b>40+ free games, no downloads</b><p>Pool, 2048, ludo, sudoku, checkers and more. On phone or PC.</p></span><span class="go">PLAY</span></a>
+<footer><p><a href="/" hreflang="es">Español</a> <i>·</i> <a href="/en/" hreflang="en">English</a></p><p>Jolly Snow Tumble is a game by <a href="https://jajagaming.com/en/games/jolly-snow-tumble/">JaJaGaming</a> · © 2026</p></footer>
+
+<div class="ov" id="help" onclick="if(event.target===this)closeM()"><div class="md" role="dialog" aria-label="How to play">
+ <button class="x" type="button" aria-label="Close" onclick="closeM()"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2>How to play</h2>
+ <div class="step on"><img class="hero" src="https://jajagaming.com/assets/thumbs/jolly-snow-tumble.webp" alt="Jolly Snow Tumble" width="120" height="120"><h3>Goal</h3><p>Santa lost his sleigh. <b>Give a present to every kid</b> in the level, <b>free the reindeer</b> and hop on the sleigh to move on.</p><p>There are <b>9 levels</b>, one for each reindeer: from Dasher to Rudolph.</p></div><div class="step"><h3>Controls</h3><p><b>PC:</b> run with <kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd>, jump and climb with <kbd>W</kbd>, <kbd>↑</kbd> or <kbd>Space</kbd>, drop with <kbd>S</kbd> or <kbd>↓</kbd>. <kbd>R</kbd> restarts the level and <kbd>P</kbd> or <kbd>Esc</kbd> pauses.</p><p><b>Phone:</b> use the on-screen buttons ◀ ▶ to run, ▲ to jump and ▼ to drop.</p></div><div class="step"><h3>Ledges, ropes and lanterns</h3><p>Jump near a snowy wall and Santa <b>grabs the ledge</b>. Jump at a rope to hang and swing. Walk into crates or sleds to <b>push them</b>.</p><p>Hit a trap and you respawn at the last <b>lantern</b> you lit. Delivered presents are never lost.</p></div><div class="step"><h3>Jo-Jo Mode and stars</h3><p>Deliver presents and dodge traps to fill the <b>Jo-Jo Mode</b> bar: for 5 seconds you run faster, jump higher and traps can't hurt you (except icy water!).</p><p>Finish without falling or under the target time to earn <b>3 stars</b>.</p></div><div class="dots"><i class=on></i><i></i><i></i><i></i></div>
+ <div class="steps-nav"><button type="button" onclick="closeM()">Skip</button><span>·</span><button class="nx" id="nx" type="button" onclick="step(1)">Next →</button></div>
+</div></div>
+<div class="ov" id="lv" onclick="if(event.target===this)closeM()"><div class="md" role="dialog" aria-label="The 9 levels">
+ <button class="x" type="button" aria-label="Close" onclick="closeM()"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2>The 9 levels</h2>
+ <ol class="lv"><li><b>Dasher</b>1. Snowy Cliff</li><li><b>Dancer</b>2. Garland Canyon</li><li><b>Prancer</b>3. Sleigh Rescue</li><li><b>Vixen</b>4. Avalanche Slope</li><li><b>Comet</b>5. Peppermint Workshop</li><li><b>Cupid</b>6. Press Hall</li><li><b>Donder</b>7. Firework Boost</li><li><b>Blitzen</b>8. Seesaw Ravine</li><li><b>Rudolph</b>9. Foggy Night</li></ol><p class="note">You can pick any level from “9 LEVELS” in the game menu.</p>
+</div></div>
+<div class="ov" id="set" onclick="if(event.target===this)closeM()"><div class="md" role="dialog" aria-label="Settings">
+ <button class="x" type="button" aria-label="Close" onclick="closeM()"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2>Settings</h2>
+ <div class="row"><span>Language</span><span><a href="/" hreflang="es">Español</a> <i>·</i> <a href="/en/" hreflang="en">English</a></span></div>
+ <div class="row"><span>Fullscreen</span><button class="btn" type="button" onclick="closeM();full()">⛶</button></div>
+ <div class="row"><span>Restart game</span><button class="btn red" type="button" onclick="closeM();restart()">↻</button></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const L={"copied": "Link copied!", "next": "Next →", "done": "Let's play!", "share": "Help Santa rescue his 9 reindeer! 🎅🦌", "title": "Jolly Snow Tumble - Free Santa Claus Platformer Game"};let cur=0;
+const $=id=>document.getElementById(id);
+window.openM=id=>{closeM();$(id).classList.add('open');if(id==='help')show(0);};
+window.closeM=()=>{document.querySelectorAll('.ov.open').forEach(o=>o.classList.remove('open'));};
+function show(n){const s=document.querySelectorAll('#help .step'),d=document.querySelectorAll('#help .dots i');cur=n;s.forEach((e,i)=>e.classList.toggle('on',i===n));d.forEach((e,i)=>e.classList.toggle('on',i===n));$('nx').textContent=n===s.length-1?L.done:L.next;}
+window.step=k=>{const total=document.querySelectorAll('#help .step').length;if(cur+k>=total){closeM();focusGame();return;}show(cur+k);};
+window.focusGame=()=>{try{$('game').focus();}catch(e){}$('stage').scrollIntoView({behavior:'smooth',block:'center'});};
+window.full=()=>{const s=$('stage');const f=s.requestFullscreen||s.webkitRequestFullscreen;if(f)f.call(s).catch?.(()=>{});};
+window.restart=()=>{const g=$('game');g.src=g.src;};
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800);}
+window.share=async()=>{const data={title:L.title,text:L.share,url:location.href.split('#')[0]};try{if(navigator.share){await navigator.share(data);return;}}catch(e){return;}try{await navigator.clipboard.writeText(L.share+' '+data.url);toast(L.copied);}catch(e){toast(data.url);}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+try{if(!localStorage.getItem('jst_seen')){openM('help');localStorage.setItem('jst_seen','1');}}catch(e){}
+}
+</script>
+</body></html>
